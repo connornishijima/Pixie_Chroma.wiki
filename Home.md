@@ -1,2 +1,2 @@
-Welcome to the Pixie_Chroma wiki!
+Welcome to the Pixie Chroma wiki!
 
